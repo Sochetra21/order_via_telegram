@@ -1,0 +1,8 @@
+bot token = 8471892539:AAFAueyjktkCCFFmtZ-Qw8w_NO70rNaq8SM
+
+
+chat id :
+{"update_id":764266254,
+"message":{"message_id":4,"from":{"id":1652129118,"is_bot":false,"first_name":"Seth","last_name":"Sochetra \ud83c\udf31","username":"chetra2422","language_code":"en"},"chat":{"id":1652129118,"first_name":"Seth","last_name":"Sochetra \ud83c\udf31","username":"chetra2422","type":"private"},"date":1765960604,"text":"hi"}}]},
+
+chat_id = 1652129118
